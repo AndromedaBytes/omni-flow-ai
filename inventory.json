@@ -1,0 +1,37 @@
+[
+  {
+    "id": "PROD-001",
+    "name": "Wireless Earbuds",
+    "warehouse": "Chennai Warehouse",
+    "inventory": 4,
+    "status": "Low Stock"
+  },
+  {
+    "id": "PROD-002",
+    "name": "Mechanical Keyboard",
+    "warehouse": "Bangalore Warehouse",
+    "inventory": 45,
+    "status": "In Stock"
+  },
+  {
+    "id": "PROD-003",
+    "name": "Ultra-wide Monitor",
+    "warehouse": "Mumbai Warehouse",
+    "inventory": 12,
+    "status": "In Stock"
+  },
+  {
+    "id": "PROD-004",
+    "name": "Ergonomic Office Chair",
+    "warehouse": "Delhi Warehouse",
+    "inventory": 30,
+    "status": "In Stock"
+  },
+  {
+    "id": "PROD-005",
+    "name": "USB-C Hub",
+    "warehouse": "Chennai Warehouse",
+    "inventory": 150,
+    "status": "In Stock"
+  }
+]
